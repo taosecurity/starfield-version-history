@@ -6,54 +6,66 @@
 <title>Starfield Version History</title>
 <meta name="description" content="This page lists every Starfield version since 2023, with dates, betas, hotfixes, highlights and links to the patch notes.">
 <style>
+/* House style (SiteStyle kit, 2026-11-29): theme, base, menu, panels, What's new, footer and phone layout come from the kit. */
 :root {
-  --bg: #f6f7f9; --surface: #ffffff; --panel2: #f0f2f5; --fg: #1c2230; --muted: #5d6678; --line: #dde1e8;
-  --accent: #3b5bdb; --accent-soft: #e6ebfb; --mark: #fff1a8; --bad: #a3202f; --bad-soft: #fde8ea;
-  --side: #151a26; --side-text: #c9cfdb; --side-muted: #7f889b;
-  --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
-  --tint-s: 70%; --tint-l: 95%; --tint-bd-s: 45%; --tint-bd-l: 85%; --tint-th-s: 55%; --tint-th-l: 90%; --tint-dot-l: 62%;
-  --pill-l: 90%; --pill-fg-l: 28%;
+  --bg: #f5f6f8; --surface: #ffffff; --panel2: #edf0f5; --fg: #1b2130; --muted: #5b6476; --line: #dce0e8; --accent: #2f56c9;
+  --side: #141925; --side-text: #c9cfdb; --side-muted: #7f889b; --side-hover: #232a3a;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --mono: ui-monospace, Consolas, monospace;
+  --tint-s: 70%; --tint-l: 95%; --tint-bd-s: 45%; --tint-bd-l: 85%; --tint-th-s: 55%; --tint-th-l: 90%;
+  --accent-soft: #e6ebfb; --mark: #fff1a8; --bad: #a3202f; --bad-soft: #fde8ea; --tint-dot-l: 62%; --pill-l: 90%; --pill-fg-l: 28%;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #10131a; --surface: #181c25; --panel2: #1f2430; --fg: #e3e7ef; --muted: #9aa3b5; --line: #2c3240;
-  --tint-s: 28%; --tint-l: 14%; --tint-bd-s: 25%; --tint-bd-l: 24%; --tint-th-s: 25%; --tint-th-l: 20%; --tint-dot-l: 62%;
-  --pill-l: 22%; --pill-fg-l: 82%;
-  --accent: #8ea6ff; --accent-soft: #232b45; --mark: #5a4b12; --bad: #ff9aa5; --bad-soft: #3a1a1f;
-  --side: #0b0e14; --side-text: #aab2c2; --side-muted: #6c7588; color-scheme: dark } }
+  --bg: #10131a; --surface: #181c25; --panel2: #232836; --fg: #e3e7ef; --muted: #9aa3b5; --line: #2c3240; --accent: #8ea6ff;
+  --side: #0b0e14; --side-text: #aab2c2; --side-muted: #6c7588; --side-hover: #1a1f2b;
+  --tint-s: 28%; --tint-l: 14%; --tint-bd-s: 25%; --tint-bd-l: 24%; --tint-th-s: 25%; --tint-th-l: 20%;
+  --accent-soft: #232b45; --mark: #5a4b12; --bad: #ff9aa5; --bad-soft: #3a1a1f; --pill-l: 22%; --pill-fg-l: 82%; color-scheme: dark } }
 :root[data-theme="dark"] {
-  --bg: #10131a; --surface: #181c25; --panel2: #1f2430; --fg: #e3e7ef; --muted: #9aa3b5; --line: #2c3240;
-  --tint-s: 28%; --tint-l: 14%; --tint-bd-s: 25%; --tint-bd-l: 24%; --tint-th-s: 25%; --tint-th-l: 20%; --tint-dot-l: 62%;
-  --pill-l: 22%; --pill-fg-l: 82%;
-  --accent: #8ea6ff; --accent-soft: #232b45; --mark: #5a4b12; --bad: #ff9aa5; --bad-soft: #3a1a1f;
-  --side: #0b0e14; --side-text: #aab2c2; --side-muted: #6c7588; color-scheme: dark }
+  --bg: #10131a; --surface: #181c25; --panel2: #232836; --fg: #e3e7ef; --muted: #9aa3b5; --line: #2c3240; --accent: #8ea6ff;
+  --side: #0b0e14; --side-text: #aab2c2; --side-muted: #6c7588; --side-hover: #1a1f2b;
+  --tint-s: 28%; --tint-l: 14%; --tint-bd-s: 25%; --tint-bd-l: 24%; --tint-th-s: 25%; --tint-th-l: 20%;
+  --accent-soft: #232b45; --mark: #5a4b12; --bad: #ff9aa5; --bad-soft: #3a1a1f; --pill-l: 22%; --pill-fg-l: 82%; color-scheme: dark }
 * { box-sizing: border-box; }
 html { background: var(--bg); }
-body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); }
-.layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); min-height: 100vh; align-items: start; }
-.toc { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--side); color: var(--side-text); font-size: 14px;
-  padding: 18px 8px; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.6 var(--body); }
+a { color: var(--accent); }
+[hidden] { display: none !important; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; margin: 0; }
+h1 { font-size: 26px; font-weight: 650; }
+h2 { font-size: 21px; font-weight: 650; line-height: 1.3; }
+p { margin: 0; }
+li::marker { color: var(--muted); }
+.layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 100vh; align-items: start; }
+.toc { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--side); color: var(--side-text);
+  padding-block: 20px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: 12px; }
 .toc ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 1px; }
 .toc li.gap { margin-top: 10px; }
 .toc a { display: flex; justify-content: space-between; gap: 8px; padding: 6px 10px; border-radius: 4px; color: var(--side-text);
-  text-decoration: none; line-height: 1.3; box-shadow: inset 4px 0 0 hsl(var(--h, 220) 30% 32%); }
+  text-decoration: none; font-size: 14px; line-height: 1.3; }
 .toc a span { color: var(--side-muted); font: 12px var(--mono); font-variant-numeric: tabular-nums; }
-.toc a:hover { background: rgba(255,255,255,.07); color: #fff; }
+.toc a:hover, .toc a:focus-visible { background: var(--side-hover); color: #fff; }
 .toc a.active { background: rgba(255,255,255,.12); color: #fff; font-weight: 600; }
+.toc a.active:hover { background: rgba(255,255,255,.18); }
+.toc a.edge { box-shadow: inset 4px 0 0 hsl(var(--h) 30% 32%); }
 .toc a.none { opacity: .45; }
-.toc a:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-main { display: grid; gap: 28px; min-width: 0; padding: 28px 16px 64px; }
-h1, h2, h3 { line-height: 1.2; text-wrap: balance; margin: 0; }
-h1 { font-size: 26px; font-weight: 650; }
-h2 { font-size: 20px; font-weight: 650; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-h2 small { font: 13px var(--mono); color: var(--muted); font-weight: 400; }
-p { margin: 0; }
+.toc a:focus-visible { outline: 2px solid #8ea6ff; outline-offset: 1px; }
+main { display: grid; gap: 28px; min-width: 0;
+  padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 header, section { display: grid; gap: 12px; min-width: 0; scroll-margin-top: 80px; }
 #stats { scroll-margin-top: 80px; }
-[hidden] { display: none !important; }
+header p { color: var(--muted); }
 .eyebrow { font: 12.5px/1.3 var(--mono); color: var(--muted); letter-spacing: .02em; }
-.lede { font-size: 16px; color: var(--muted); }
+.lede { font-size: 16px; }
 .byline { font-size: 14px; color: var(--muted); }
-a { color: var(--accent); }
+section.cat { background: hsl(var(--h) var(--tint-s) var(--tint-l)); border: 1px solid hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l));
+  border-radius: 14px; padding: 16px 18px 18px; }
+section.cat > h2 { font-size: 21px; padding-bottom: 6px; border-bottom: 1px solid hsl(var(--h) var(--tint-bd-s) var(--tint-bd-l)); }
+section.cat ul { margin: 0; padding-left: 1.25em; display: grid; gap: 6px; }
+section.cat ol { margin: 0; padding-left: 1.25em; display: grid; gap: 6px; }
+section.cat code, section.cat pre { background: hsl(var(--h) var(--tint-th-s) var(--tint-th-l)); }
+section.news { --h: 25; }
+footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 4px; }
+section.year > h2 { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+h2 small { font: 13px var(--mono); color: var(--muted); font-weight: 400; }
 code { font: 13px var(--mono); background: var(--panel2); padding: 1px 4px; border-radius: 4px; overflow-wrap: anywhere; }
 .errors { border: 1px solid var(--bad); background: var(--bad-soft); color: var(--bad); border-radius: 10px; padding: 12px 16px; display: grid; gap: 6px; }
 .errors ul { margin: 0; padding-left: 1.2em; }
@@ -104,17 +116,17 @@ td.l a { white-space: nowrap; margin-right: 10px; }
   background: hsl(var(--h) var(--s) var(--pill-l)); color: hsl(var(--h) 60% var(--pill-fg-l)); }
 mark { background: var(--mark); color: inherit; border-radius: 2px; }
 .kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 10px; }
-.kind { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; display: flex; gap: 10px; align-items: baseline; font-size: 14px; }
+.kind { background: var(--surface); border: 1px solid var(--line); border-top: 5px solid hsl(var(--h) 60% var(--tint-dot-l));
+  border-radius: 10px; padding: 10px 14px; display: flex; gap: 10px; align-items: baseline; font-size: 14px; }
 .kind p { color: var(--muted); }
-.about { display: grid; gap: 10px; }
-.about ul, .about ol { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
-pre { margin: 0; background: var(--panel2); border-radius: 8px; padding: 10px 12px; overflow-x: auto; font: 12.5px/1.5 var(--mono); }
-footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 4px; }
+pre { margin: 0; border-radius: 8px; padding: 10px 12px; overflow-x: auto; font: 12.5px/1.5 var(--mono); }
 @media (max-width: 860px) {
   .layout { display: block; }
-  .toc { position: static; height: auto; padding: 10px 16px; }
-  .toc ul { display: flex; flex-wrap: wrap; gap: 2px; }
+  .toc { position: static; height: auto; padding: 14px 16px; }
+  .toc ul { display: flex; flex-wrap: wrap; gap: 4px; }
   .toc li.gap { margin-top: 0; }
+  h1 { font-size: 28px; }
+  section.cat { padding: 14px 12px 16px; }
   /* phone: each row becomes a small card so nothing scrolls sideways */
   table, tbody, tr, td { display: block; }
   thead { display: none; }
@@ -134,19 +146,19 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
 <nav class="toc" aria-label="Sections">
   <ul>
     <li><a href="#top">Top</a></li>
-    <li><a href="#stats" style="--h:205">Summary</a></li>
-    <li><a href="#news" style="--h:25">What's new</a></li>
-    <li><a href="#timeline-sec" style="--h:140">Timeline</a></li>
+    <li><a class="edge" href="#stats" style="--h:205">Summary</a></li>
+    <li><a class="edge" href="#news" style="--h:25">What's new</a></li>
+    <li><a class="edge" href="#timeline-sec" style="--h:140">Timeline</a></li>
     <li class="gap" id="toc-years"></li>
-    <li class="gap"><a href="#milestones" style="--h:25">Other milestones</a></li>
-    <li><a href="#kinds" style="--h:45">Kinds of version</a></li>
-    <li><a href="#edit" style="--h:275">Adding a version</a></li>
-    <li><a href="#about" style="--h:340">About this list</a></li>
+    <li class="gap"><a class="edge" href="#milestones" style="--h:175">Other milestones</a></li>
+    <li><a class="edge" href="#kinds" style="--h:45">Kinds of version</a></li>
+    <li><a class="edge" href="#edit" style="--h:275">Adding a version</a></li>
+    <li><a class="edge" href="#about" style="--h:340">About this list</a></li>
   </ul>
 </nav>
 <main>
 <header id="top">
-  <p class="eyebrow"><span id="eyebrow-n">loading versions.csv</span> &middot; page built 2026-11-21 21:51 UTC</p>
+  <p class="eyebrow"><span id="eyebrow-n">loading versions.csv</span> &middot; page built 2026-11-29 16:43 UTC</p>
   <h1>Starfield Version History</h1>
   <p class="lede">This page lists every Starfield version from the 2023 review build to today. For each one it shows when it came out, what kind of update it was, and its highlights and links to the patch notes on SteamDB and Bethesda.net.</p>
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
@@ -154,9 +166,10 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
   <div class="errors" id="errors" hidden><strong>Some lines of versions.csv could not be shown:</strong><ul></ul></div>
   <div class="stats" id="stats"></div>
 </header>
-<section id="news" class="about">
+<section id="news" class="cat news" style="--h:25">
   <h2>What's new</h2>
   <ul>
+    <li><strong>2026-11-29.</strong> The page now has the same look as the other Richard Presents pages: the same menu, What's new panel, section panels and footer.</li>
     <li><strong>2026-11-19.</strong> Bethesda opened its <a href="https://starfield.creationkit.bethesda.net/Main_Page" target="_blank" rel="noopener">official Creation Kit documentation</a> for Starfield to the public. It isn't a game version, so it is listed under <a href="#milestones">Other milestones</a>.</li>
     <li><strong>2026-06-11.</strong> Version 1.16.244 is the current Starfield version. It is a patch with bug fixes, and no newer version had come out by 2026-11-20.</li>
     <li><strong>2026-04-07.</strong> Version 1.16.236 was a major update that brought Free Lanes and the Terran Armada.</li>
@@ -176,27 +189,27 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
 </div>
 <p id="nomatch" hidden>No versions match.</p>
 <div id="years" style="display:grid;gap:20px"></div>
-<section id="milestones" class="about">
+<section id="milestones" class="cat" style="--h:175">
   <h2>Other milestones</h2>
   <p>These events matter to players and modders but aren't game versions, so they aren't counted above.</p>
   <ul>
     <li><strong>2026-11-19: <a href="https://starfield.creationkit.bethesda.net/Main_Page" target="_blank" rel="noopener">Official Creation Kit documentation</a>.</strong> Bethesda opened its Creation Kit documentation wiki for Starfield to the public: the official reference for making mods with the Creation Kit. It came with no new game or Creation Kit version.</li>
   </ul>
 </section>
-<section id="kinds">
+<section id="kinds" class="cat" style="--h:45">
   <h2>Kinds of version</h2>
   <div class="kinds">
-    <div class="kind"><span class="pill" style="--h:45;--s:85%">Launch</span><p>The launch version is the one the game came out with on 2023-09-06.</p></div>
-    <div class="kind"><span class="pill" style="--h:140;--s:50%">Major update</span><p>A major update is a large update that adds features or content, or comes with an expansion.</p></div>
-    <div class="kind"><span class="pill" style="--h:205;--s:65%">Patch</span><p>A patch is a regular update, made mostly of bug fixes and small improvements.</p></div>
-    <div class="kind"><span class="pill" style="--h:340;--s:60%">Hotfix</span><p>A hotfix is a small, quick fix released soon after another update.</p></div>
-    <div class="kind"><span class="pill" style="--h:275;--s:50%">Beta</span><p>A beta is an update offered first as an opt-in test on Steam before everyone gets it.</p></div>
-    <div class="kind"><span class="pill" style="--h:25;--s:75%">Creation Kit only</span><p>In a Creation Kit only update, the Creation Kit (the modding tool) changed but the game did not.</p></div>
-    <div class="kind"><span class="pill" style="--h:220;--s:12%">Pre-release</span><p>Pre-release builds came before launch: the review copy and early access.</p></div>
+    <div class="kind" style="--h:45;--s:85%"><span class="pill">Launch</span><p>The launch version is the one the game came out with on 2023-09-06.</p></div>
+    <div class="kind" style="--h:140;--s:50%"><span class="pill">Major update</span><p>A major update is a large update that adds features or content, or comes with an expansion.</p></div>
+    <div class="kind" style="--h:205;--s:65%"><span class="pill">Patch</span><p>A patch is a regular update, made mostly of bug fixes and small improvements.</p></div>
+    <div class="kind" style="--h:340;--s:60%"><span class="pill">Hotfix</span><p>A hotfix is a small, quick fix released soon after another update.</p></div>
+    <div class="kind" style="--h:275;--s:50%"><span class="pill">Beta</span><p>A beta is an update offered first as an opt-in test on Steam before everyone gets it.</p></div>
+    <div class="kind" style="--h:25;--s:75%"><span class="pill">Creation Kit only</span><p>In a Creation Kit only update, the Creation Kit (the modding tool) changed but the game did not.</p></div>
+    <div class="kind" style="--h:220;--s:12%"><span class="pill">Pre-release</span><p>Pre-release builds came before launch: the review copy and early access.</p></div>
   </div>
   <p class="byline">The same version number can appear twice: once as a Steam beta and again when everyone gets it, or as the early access build and then the launch build.</p>
 </section>
-<section id="edit" class="about">
+<section id="edit" class="cat" style="--h:275">
   <h2>Adding a version</h2>
   <p>The list lives in one plain file, <a href="https://github.com/taosecurity/starfield-version-history/blob/main/versions.csv"><code>versions.csv</code></a>, in the page's GitHub repository. The page reads it every time it opens. To add a version, the repository owner opens <a href="https://github.com/taosecurity/starfield-version-history/edit/main/versions.csv">versions.csv in GitHub's editor</a>, copies the last line, changes it and commits. The page shows the change a minute or two later. Richard may also ask Claude to update the page with new release data.</p>
   <pre>2026-06-11,1.16.244,Patch,Bug updates,https://steamdb.info/patchnotes/23518663/,https://bethesda.net/...,</pre>
@@ -209,7 +222,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
   </ul>
   <p>Anyone else who spots a wrong date or a missing version can <a href="https://github.com/taosecurity/starfield-version-history/issues">open an issue</a>.</p>
 </section>
-<section id="about" class="about">
+<section id="about" class="cat" style="--h:340">
   <h2>About this list</h2>
   <ul>
     <li>Richard Bejtlich has been manually compiling this list since September 2023, and asked Claude to convert it from a private Google Sheet into a public page hosted by GitHub.</li>
@@ -221,10 +234,116 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
 </section>
 <footer>
   <p><a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> of Richard Presents Starfield Essentials made this page: <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">youtube.com/@RichardBejtlich</a>.</p>
-  <p>The page code is MIT licensed, and its source and data are at <a href="https://github.com/taosecurity/starfield-version-history">github.com/taosecurity/starfield-version-history</a>.</p>
+  <p>This is an unofficial page, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media. The page code is MIT licensed.</p>
+  <p>The source is at <a href="https://github.com/taosecurity/starfield-version-history">github.com/taosecurity/starfield-version-history</a>.</p>
 </footer>
 </main>
 </div>
+<script>
+function startSpy() { if (startSpy.done) return; startSpy.done = true;
+/* SiteStyle house kit: spy.js (2026-11-29)
+   Lights the menu link of the section in view. This is the Development Hub's script (StarfieldEssentialsHub\build.py,
+   SPY, hub 0e274e3, after five code-review rounds) made generic. Inline it in a <script> at the end of <body>;
+   it has no dependencies and changes nothing but the links' "active" class and aria-current.
+
+   Settings, as attributes on the menu element (all optional):
+     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). The hub uses
+                           a.sec so the indented card links never light up.
+     data-spy-line="100"   how far from the top of the window, in px, a section's top must reach to count as
+                           "in view" (default 100). Keep it larger than the sections' scroll-margin-top, so a
+                           menu click always lights the section it jumped to.
+   The menu element is the first element with a data-spy attribute, or else the first .toc.
+
+   window.houseSpy.refresh() asks for a fresh check. The script already rechecks after scrolling, resizing,
+   an address-bar change, any change in the page's size (a search that hides rows or sections, a fold that
+   opens, a chart that draws) and any change to a section's hidden, class or style attribute, so a page
+   rarely needs it. */
+(function () {
+  'use strict';
+  // At the end of <body> it starts at once; anywhere earlier it waits for the page to be parsed.
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  function start() {
+    var menu = document.querySelector('[data-spy]') || document.querySelector('.toc');
+    if (!menu) return;
+    var sel = menu.getAttribute('data-spy') || 'a[href^="#"]';
+    var line = parseFloat(menu.getAttribute('data-spy-line'));
+    if (!(line >= 0)) line = 100;
+    var found;
+    try { found = [].slice.call(menu.querySelectorAll(sel)); } catch (err) { return; }   // a bad selector turns it off, quietly
+
+    function byId(raw) {   // an id as written, or as the address bar percent-encodes it
+      var el = document.getElementById(raw);
+      if (!el) { try { el = document.getElementById(decodeURIComponent(raw)); } catch (err) { el = null; } }
+      return el;
+    }
+    var pairs = [], targets = [];   // pairs: each taking-part link and its section; targets: the sections, in page order
+    found.forEach(function (a) {
+      var href = a.getAttribute('href') || '';
+      if (href.charAt(0) !== '#' || href.length < 2) return;
+      var t = byId(href.slice(1));
+      if (!t) return;
+      pairs.push({ a: a, t: t });
+      if (targets.indexOf(t) < 0) targets.push(t);
+    });
+    if (!targets.length) return;
+    targets.sort(function (x, y) { return x.compareDocumentPosition(y) & 4 ? -1 : 1; });   // 4 = y follows x
+
+    // A section a search or filter has hidden (display: none, on itself or a parent) has no boxes; it is never lit.
+    function shown(t) { return t.getClientRects().length > 0; }
+
+    // The section the address bar points at (a menu click, Back/Forward or a shared link sets it), if it is on screen.
+    // The hash may name the section itself or anything inside it.
+    function hashSection(vis) {
+      var el = location.hash.length > 1 ? byId(location.hash.slice(1)) : null;
+      while (el && vis.indexOf(el) < 0) el = el.parentElement;
+      if (!el) return null;
+      var r = el.getBoundingClientRect();
+      return r.top < window.innerHeight && r.bottom > 0 ? el : null;
+    }
+
+    var current, queued = false;   // current starts undefined, so the first check always sets the links
+    function update() {
+      queued = false;
+      var vis = targets.filter(shown), cur = null;
+      if (vis.length) {
+        cur = vis[0];
+        for (var i = 0; i < vis.length; i++) { if (vis[i].getBoundingClientRect().top <= line) cur = vis[i]; }
+        // At the very bottom the sections near the end can't reach the line: light the one the reader jumped to if it
+        // is on screen, else the last one. Not when the whole page fits.
+        var h = document.documentElement.scrollHeight;
+        var bottom = h > window.innerHeight && Math.ceil(window.innerHeight + window.scrollY) >= h - 4;
+        if (bottom) {
+          // only a jump to a section after the one at the line counts; an old jump the reader scrolled past doesn't
+          var jumped = hashSection(vis);
+          cur = jumped && vis.indexOf(jumped) > vis.indexOf(cur) ? jumped : vis[vis.length - 1];
+        }
+      }
+      if (cur === current) return;
+      current = cur;
+      pairs.forEach(function (p) {
+        var on = p.t === cur;
+        p.a.classList.toggle('active', on);
+        if (on) p.a.setAttribute('aria-current', 'location'); else p.a.removeAttribute('aria-current');
+      });
+    }
+    function queue() { if (!queued) { queued = true; requestAnimationFrame(update); } }
+
+    window.addEventListener('hashchange', queue);
+    window.addEventListener('scroll', queue, { passive: true });
+    window.addEventListener('resize', queue);
+    window.addEventListener('load', queue);
+    if ('ResizeObserver' in window) new ResizeObserver(queue).observe(document.body);
+    if ('MutationObserver' in window) {
+      var mo = new MutationObserver(queue);
+      targets.forEach(function (t) { mo.observe(t, { attributes: true, attributeFilter: ['hidden', 'class', 'style'] }); });
+    }
+    window.houseSpy = { refresh: queue };
+    update();
+  }
+})();
+}
+window.startSpy = startSpy;
+</script>
 <script>
 (function () {
   var KINDS = [["Launch", 45, 85], ["Major update", 140, 50], ["Patch", 205, 65], ["Hotfix", 340, 60], ["Beta", 275, 50], ["Creation Kit only", 25, 75], ["Pre-release", 220, 12]];
@@ -318,7 +437,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
       var box = $('errors'); box.hidden = false;
       var ul = box.querySelector('ul'); data.errs.forEach(function (e) { ul.appendChild(el('li', null, e)); });
     }
-    if (!rows.length) { $('nomatch').hidden = false; $('eyebrow-n').textContent = '0 versions shown'; return; }
+    if (!rows.length) { $('nomatch').hidden = false; $('eyebrow-n').textContent = '0 versions shown'; window.startSpy(); return; }
     // days since the previous version (any kind)
     rows.forEach(function (r, i) { r.gap = i ? Math.round((r.t - rows[i - 1].t) / DAY) : null; });
     // game versions everyone got: not betas, pre-release builds or Creation Kit only updates
@@ -340,6 +459,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     timeline(rows);
     table(rows);
     filters(rows);
+    window.startSpy();
   }
 
   function timeline(rows) {
@@ -401,7 +521,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
         body.appendChild(row);
       });
       tb.appendChild(body); fr.appendChild(tb); sec.appendChild(fr); host.appendChild(sec);
-      var li = el('li', yi ? null : { 'class': 'gap' }), a = el('a', { href: '#y' + y, style: '--h:' + [205, 140, 275, 45, 340][yi % 5] }, y + ' ');
+      var li = el('li', yi ? null : { 'class': 'gap' }), a = el('a', { 'class': 'edge', href: '#y' + y, style: '--h:' + [205, 140, 275, 45, 340][yi % 5] }, y + ' ');
       a.appendChild(el('span')); li.appendChild(a); toc.parentNode.insertBefore(li, toc);
     });
     toc.remove();
@@ -453,7 +573,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     apply();
   }
 
-  function fail(msg) { var box = $('errors'); box.hidden = false; box.querySelector('ul').appendChild(el('li', null, msg)); $('eyebrow-n').textContent = 'versions.csv could not be read'; }
+  function fail(msg) { var box = $('errors'); box.hidden = false; box.querySelector('ul').appendChild(el('li', null, msg)); $('eyebrow-n').textContent = 'versions.csv could not be read'; window.startSpy(); }
   var inline = document.getElementById('csv');
   if (inline) render(load(JSON.parse(inline.textContent)));
   else fetch('versions.csv', { cache: 'no-cache' }).then(function (r) {
