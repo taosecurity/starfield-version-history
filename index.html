@@ -6,7 +6,7 @@
 <title>Starfield Version History</title>
 <meta name="description" content="This page lists every Starfield version since 2023, with dates, betas, hotfixes, highlights and links to the patch notes.">
 <style>
-/* House style (SiteStyle kit, 2026-11-29): theme, base, menu, panels, What's new, footer and phone layout come from the kit. */
+/* House style (2026-11-29): theme, base, menu, panels, What's new, footer and phone layout come from the kit. */
 :root {
   --bg: #f5f6f8; --surface: #ffffff; --panel2: #edf0f5; --fg: #1b2130; --muted: #5b6476; --line: #dce0e8; --accent: #2f56c9;
   --side: #141925; --side-text: #c9cfdb; --side-muted: #7f889b; --side-hover: #232a3a;
@@ -158,7 +158,7 @@ pre { margin: 0; border-radius: 8px; padding: 10px 12px; overflow-x: auto; font:
 </nav>
 <main>
 <header id="top">
-  <p class="eyebrow"><span id="eyebrow-n">loading versions.csv</span> &middot; page built 2026-11-29 16:43 UTC</p>
+  <p class="eyebrow"><span id="eyebrow-n">loading versions.csv</span> &middot; page built 2026-11-29 17:03 UTC</p>
   <h1>Starfield Version History</h1>
   <p class="lede">This page lists every Starfield version from the 2023 review build to today. For each one it shows when it came out, what kind of update it was, and its highlights and links to the patch notes on SteamDB and Bethesda.net.</p>
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
@@ -241,9 +241,8 @@ pre { margin: 0; border-radius: 8px; padding: 10px 12px; overflow-x: auto; font:
 </div>
 <script>
 function startSpy() { if (startSpy.done) return; startSpy.done = true;
-/* SiteStyle house kit: spy.js (2026-11-29)
-   Lights the menu link of the section in view. This is the Development Hub's script (StarfieldEssentialsHub\build.py,
-   SPY, hub 0e274e3, after five code-review rounds) made generic. Inline it in a <script> at the end of <body>;
+/* Menu highlight (2026-11-29)
+   Lights the menu link of the section in view. It is the same script on every Richard Presents page. Inline it in a <script> at the end of <body>;
    it has no dependencies and changes nothing but the links' "active" class and aria-current.
 
    Settings, as attributes on the menu element (all optional):
