@@ -163,11 +163,11 @@ pre { margin: 0; border-radius: 8px; padding: 10px 12px; overflow-x: auto; font:
 </nav>
 <main>
 <header id="top">
-  <p class="eyebrow"><span id="eyebrow-n">loading versions.csv</span> &middot; page built 2026-12-03 17:14 UTC</p>
+  <p class="eyebrow"><span id="eyebrow-n">loading versions.csv</span> &middot; page built 2026-12-03 23:56 UTC</p>
   <h1>Starfield Version History</h1>
   <p class="lede">This page lists every Starfield version from the 2023 review build to today. For each one it shows when it came out, what kind of update it was, and its highlights and links to the patch notes on SteamDB and Bethesda.net.</p>
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
-  <p class="byline">More Starfield tools and references are on the <a href="https://taosecurity.github.io/">Richard Presents Development Hub</a>.</p>
+  <p class="byline">More Starfield tools and references are on the <a href="https://taosecurity.github.io/" target="_blank" rel="noopener">Richard Presents Development Hub</a>.</p>
   <div class="errors" id="errors" hidden><strong>Some lines of versions.csv could not be shown:</strong><ul></ul></div>
   <div class="stats" id="stats"></div>
 </header>
@@ -264,7 +264,7 @@ function startSpy() { if (startSpy.done) return; startSpy.done = true;
    it has no dependencies and changes nothing but the links' "active" class and aria-current.
 
    Settings, as attributes on the menu element (all optional):
-     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). The hub uses
+     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). A page can use
                            a.sec so the indented card links never light up.
      data-spy-line="100"   how far from the top of the window, in px, a section's top must reach to count as
                            "in view" (default 100). Keep it larger than the sections' scroll-margin-top, so a
