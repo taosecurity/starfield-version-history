@@ -18,19 +18,14 @@
   "assets/spy.bb87367892.js",
   "assets/vh.9bafed622d.js",
   "assets/vh.df21e0a85e.css",
-  "index.html",
-  "preview.html"
+  "index.html"
  ],
- "fingerprint": "sha256:78a6c73bbbceca6a03cd49c2c2754fcb6d72f7b534d68197c5a4c73794a4b3af",
+ "fingerprint": "sha256:3ab39208e2f74f70cc21f226148c097ea3d223ecce595afb32fb35b072422e3a",
  "kit": "1",
  "pages": {
   "index.html": {
    "date": "2026-12-16",
    "hash": "5718c6a41838dcfb5edd17b1427e9b0286b8cde306df30c9b7d743b0618f1a8d"
-  },
-  "preview.html": {
-   "date": "2026-12-16",
-   "hash": "b6a9db329732b6c2b86318ceb096640abbd7b0bc5ae6c1c88a711a7ba5857d84"
   }
  },
  "schema": 1
