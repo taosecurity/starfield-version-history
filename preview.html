@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Starfield Version History | Starfield Version History</title>
+<meta name="description" content="This page lists every Starfield version since 2023, with dates, betas, hotfixes, highlights and links to the patch notes.">
+<link rel="canonical" href="https://taosecurity.github.io/starfield-version-history/preview.html">
+<link rel="stylesheet" href="assets/house.839a8aa387.css">
+<link rel="stylesheet" href="assets/kit.bca1a2c808.css">
+<link rel="stylesheet" href="assets/vh.df21e0a85e.css">
+</head>
+<body>
+<div class="layout">
+<nav class="toc" aria-label="Pages and sections" data-spy="a.sec"><ul>
+    <li><a class="sec" href="#top">Top</a></li>
+    <li><a class="sec edge h205" href="#stats">Summary</a></li>
+    <li><a class="sec edge h25" href="#whats-new">What's new</a></li>
+    <li><a class="sec edge h140" href="#timeline-sec">Timeline</a></li>
+    <li class="gap"><a class="sec edge h205" href="#y2026">2026 <span></span></a></li>
+    <li><a class="sec edge h140" href="#y2025">2025 <span></span></a></li>
+    <li><a class="sec edge h275" href="#y2024">2024 <span></span></a></li>
+    <li><a class="sec edge h45" href="#y2023">2023 <span></span></a></li>
+    <li class="gap"><a class="sec edge h175" href="#milestones">Other milestones</a></li>
+    <li><a class="sec edge h45" href="#kinds">Kinds of version</a></li>
+    <li><a class="sec edge h275" href="#edit">Adding a version</a></li>
+    <li><a class="sec edge h340" href="#about">About this list</a></li>
+</ul></nav>
+<main>
+<header id="top">
+  <p class="eyebrow"><span id="eyebrow-n">loading versions.csv</span> &middot; page built 2026-12-16</p>
+  <div class="titlebar"><h1>Starfield Version History</h1></div>
+  <p class="lede">This page lists every Starfield version from the 2023 review build to today. For each one it shows when it came out, what kind of update it was, and its highlights and links to the patch notes on SteamDB and Bethesda.net.</p>
+  <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
+  <p class="byline">More Starfield tools and references are on the <a href="https://taosecurity.github.io/" target="_blank" rel="noopener">Richard Presents Development Hub</a>.</p>
+  <div class="errors" id="errors" hidden><strong>Some lines of versions.csv could not be shown:</strong><ul></ul></div>
+  <div class="stats" id="stats"></div>
+</header>
+
+<section id="richards-mods" class="cat mods h350">
+  <h2>Richard is modding</h2>
+  <ul>
+    <li>Try Richard's mods at <a href="https://creations.bethesda.net/en/starfield/all?author_displayname=taosecurity" target="_blank" rel="noopener">Creations</a> and <a href="https://www.nexusmods.com/profile/taosecurity/mods" target="_blank" rel="noopener">Nexus Mods</a>.</li>
+    <li>Need help with Richard's mods? Visit <a href="https://taosecurity.github.io/starfield-help-richard-help-you/" target="_blank" rel="noopener">Help Richard Help You</a>. Read Richard's <a href="https://taosecurity.github.io/starfield-pmt-guide/" target="_blank" rel="noopener">Public Modding Tools guide</a>.</li>
+  </ul>
+</section>
+<section id="whats-new" class="cat news h25"><h2>What&#x27;s new</h2><ul><li><strong>2026-12-03.</strong> The page now has a Richard is modding panel that links to Richard&#x27;s mods at Creations and Nexus Mods, and to Help Richard Help You.</li><li><strong>2026-11-29.</strong> The page now has the same look as the other Richard Presents pages: the same menu, What&#x27;s new panel, section panels and footer.</li><li><strong>2026-11-19.</strong> Bethesda opened its <a href="https://starfield.creationkit.bethesda.net/Main_Page" target="_blank" rel="noopener">official Creation Kit documentation</a> for Starfield to the public. It isn&#x27;t a game version, so it is listed under <a href="#milestones">Other milestones</a>.</li></ul><details class="news-older"><summary>Earlier changes (2)</summary><ul><li><strong>2026-06-11.</strong> Version 1.16.244 is the current Starfield version. It is a patch with bug fixes, and no newer version had come out by 2026-11-20.</li><li><strong>2026-04-07.</strong> Version 1.16.236 was a major update that brought Free Lanes and the Terran Armada.</li></ul></details></section>
+
+<div class="lead"><section id="timeline-sec">
+  <h2>Timeline</h2>
+  <div class="panel"><div id="timeline"></div></div>
+  <div class="legend" id="legend"></div>
+  <p class="byline">Hover over a dot for its version, or click it to jump to its row.</p>
+</section>
+<div class="bar">
+  <div class="qwrap"><input type="search" id="q" placeholder="Search versions and highlights (press /)" aria-label="Search">
+  <button type="button" id="qclear">Clear</button></div>
+  <div class="chips" id="chips" aria-label="Show kinds"></div>
+  <span class="count" id="count"></span>
+</div>
+<p id="nomatch" hidden>No versions match.</p>
+<div id="years" class="years">
+<section id="y2026" class="year h205" hidden></section>
+<section id="y2025" class="year h140" hidden></section>
+<section id="y2024" class="year h275" hidden></section>
+<section id="y2023" class="year h45" hidden></section>
+</div>
+<section id="milestones" class="cat h175">
+  <h2>Other milestones</h2>
+  <p>These events matter to players and modders but aren't game versions, so they aren't counted above.</p>
+  <ul>
+    <li><strong>2026-11-19: <a href="https://starfield.creationkit.bethesda.net/Main_Page" target="_blank" rel="noopener">Official Creation Kit documentation</a>.</strong> Bethesda opened its Creation Kit documentation wiki for Starfield to the public: the official reference for making mods with the Creation Kit. It came with no new game or Creation Kit version.</li>
+  </ul>
+</section>
+<section id="kinds" class="cat h45">
+  <h2>Kinds of version</h2>
+  <div class="kinds">
+    <div class="kind kd0"><span class="pill">Launch</span><p>The launch version is the one the game came out with on 2023-09-06.</p></div>
+    <div class="kind kd1"><span class="pill">Major update</span><p>A major update is a large update that adds features or content, or comes with an expansion.</p></div>
+    <div class="kind kd2"><span class="pill">Patch</span><p>A patch is a regular update, made mostly of bug fixes and small improvements.</p></div>
+    <div class="kind kd3"><span class="pill">Hotfix</span><p>A hotfix is a small, quick fix released soon after another update.</p></div>
+    <div class="kind kd4"><span class="pill">Beta</span><p>A beta is an update offered first as an opt-in test on Steam before everyone gets it.</p></div>
+    <div class="kind kd5"><span class="pill">Creation Kit only</span><p>In a Creation Kit only update, the Creation Kit (the modding tool) changed but the game did not.</p></div>
+    <div class="kind kd6"><span class="pill">Pre-release</span><p>Pre-release builds came before launch: the review copy and early access.</p></div>
+  </div>
+  <p class="byline">The same version number can appear twice: once as a Steam beta and again when everyone gets it, or as the early access build and then the launch build.</p>
+</section>
+<section id="edit" class="cat h275">
+  <h2>Adding a version</h2>
+  <p>The list lives in one plain file, <a href="https://github.com/taosecurity/starfield-version-history/blob/main/versions.csv"><code>versions.csv</code></a>, in the page's GitHub repository. The page reads it every time it opens. To add a version, the repository owner opens <a href="https://github.com/taosecurity/starfield-version-history/edit/main/versions.csv">versions.csv in GitHub's editor</a>, copies the last line, changes it and commits. The page shows the change a minute or two later. Richard may also ask Claude to update the page with new release data.</p>
+  <pre>2026-06-11,1.16.244,Patch,Bug updates,https://steamdb.info/patchnotes/23518663/,https://bethesda.net/...,</pre>
+  <ul>
+    <li>The seven fields are Date, Version, Kind, Highlights, SteamDB link, Bethesda (or other) link and one extra link. Leave a field empty but keep its comma.</li>
+    <li>Dates are written year-month-day, like 2026-06-11. The order of lines doesn't matter; the page sorts them.</li>
+    <li>Kind is one of: Launch, Major update, Patch, Hotfix, Beta, Creation Kit only, Pre-release.</li>
+    <li>Put text that contains a comma in double quotes: <code>"Major update with maps, gameplay"</code>.</li>
+    <li>If a line has a mistake, the page still shows all the other lines and names the bad one in a red box at the top.</li>
+  </ul>
+  <p>Anyone else who spots a wrong date or a missing version can <a href="https://github.com/taosecurity/starfield-version-history/issues">open an issue</a>.</p>
+</section>
+<section id="about" class="cat h340">
+  <h2>About this list</h2>
+  <ul>
+    <li>Richard Bejtlich has been manually compiling this list since September 2023, and asked Claude to convert it from a private Google Sheet into a public page hosted by GitHub.</li>
+    <li>This is an unofficial list, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.</li>
+    <li>Dates are when each version reached Steam (betas: when the opt-in beta opened). Xbox and Game Pass sometimes got an update on a different day.</li>
+    <li>SteamDB keeps the full list of Steam builds, including ones Bethesda didn't announce: <a href="https://steamdb.info/app/1716740/patchnotes/" target="_blank" rel="noopener">steamdb.info/app/1716740/patchnotes</a>.</li>
+    <li>Some updates share one Bethesda article, for example a beta and its full release, so two rows can link the same notes.</li>
+    <li>The page code is MIT licensed.</li>
+  </ul>
+</section>
+<script type="application/json" id="csv">"Date,Version,Kind,Highlights,SteamDB,Bethesda,Also\n2023-08-17,1.6.35.0,Pre-release,Review version,,https://steamcommunity.com/app/1716740/discussions/0/3816290897715321677/,\n2023-08-31,1.7.23,Pre-release,Early access version,https://steamdb.info/patchnotes/12051365/,https://insider-gaming.com/details-on-first-starfield-early-access-patch/,\n2023-09-06,1.7.23,Launch,Release version,,,\n2023-09-13,1.7.29,Patch,Bug fixes,https://steamdb.info/patchnotes/12128396/,https://bethesda.net/en/game/starfield/article/3DKJAom2GjFh4P3gprf5E9/starfield-updates-and-mod-support-september-13-2023,\n2023-09-25,1.7.33,Patch,Bug fixes,https://steamdb.info/patchnotes/12212450/,https://bethesda.net/en/article/2tVRV3XjTtqO1hDsO5VPTi/starfield-update-1-7-33-september-25-2023,\n2023-10-09,1.7.36,Patch,Bug fixes,https://steamdb.info/patchnotes/12356809/,https://bethesda.net/en/article/5IleyfqI44NacBQGGC20Km/starfield-updates-1-7-36-october-09-2023,\n2023-11-08,1.8.83,Beta,Steam beta enabled,,https://bethesda.net/en/article/6BV2LYrp98qW4F15zfejEA/starfield-beta-update-1-8-83-notes-november-8-2023,\n2023-11-10,1.8.84,Patch,Bug fixes,,https://bethesda.net/en/article/6BV2LYrp98qW4F15zfejEA/starfield-beta-update-1-8-83-notes-november-8-2023,\n2023-11-20,1.8.86,Patch,Bug fixes,https://steamdb.info/patchnotes/12752943/,https://bethesda.net/en/article/3V830KanHH0I2zTIKraEih/starfield-update-1-8-86-notes-november-20-2023,\n2023-12-01,1.8.87,Beta,Asteroid follower fix,,https://bethesda.net/en/article/Tfjf4LvUl7eRSyJKnzpLA/starfield-beta-update-1-8-87-notes-december-1-2023,\n2023-12-11,1.8.88,Patch,First attempt to address long play save crash,https://steamdb.info/patchnotes/12905200/,https://bethesda.net/en/article/vmILDnzhDHV83T0vt8MXU/starfield-update-1-8-88-notes-december-11-2023,\n2024-01-18,1.9.47.0,Beta,Large update beta,,https://bethesda.net/en/article/7rNcXwvJzZzHaDYkgjZclN/starfield-update-1-9-47-0-notes-january-18-2024-in-beta,\n2024-01-30,1.9.51.0,Major update,Large update with many fixes,https://steamdb.info/patchnotes/13256085/,https://bethesda.net/en/article/7rNcXwvJzZzHaDYkgjZclN/starfield-update-1-9-47-0-notes-january-18-2024-in-beta,\n2024-02-20,1.9.67,Patch,Form ID fix,https://steamdb.info/patchnotes/13342077/,https://bethesda.net/en/article/7t4cuMiS3neUd9aykDhDkT/starfield-update-1-9-67-notes-february-7-2024,\n2024-03-04,1.9.71,Hotfix,Bug fixes,https://steamdb.info/patchnotes/13597996/,https://x.com/BethesdaStudios/status/1764732653226303488,\n2024-03-19,1.10.31,Major update,Large update,https://steamdb.info/patchnotes/13665638/,https://bethesda.net/en/article/FkSH4RJ9HwfNU1M72Tl23/starfield-update-1-10-31-march-19-2024,\n2024-03-26,1.10.32,Hotfix,Bug fixes,https://steamdb.info/patchnotes/13816895/,https://x.com/BethesdaStudios/status/1772655959740985761,\n2024-05-01,1.11.33,Beta,Major update beta,,https://bethesda.net/en/game/starfield/article/174M0cdUyxhn9mI0AvkcN9/starfield-update-1-11-33-may-1-2024,\n2024-05-15,1.11.36,Major update,\"Major update with maps, gameplay, ship decoration, XSX display\",https://steamdb.info/patchnotes/14311169/,https://bethesda.net/en/game/starfield/article/174M0cdUyxhn9mI0AvkcN9/starfield-update-1-11-33-may-1-2024,\n2024-06-09,1.12.30,Major update,\"Major update with Creations, Creation Kit, Tracker's Alliance\",https://steamdb.info/patchnotes/14607349/,https://bethesda.net/en/game/starfield/article/5fJOins2DKdriTNVBvBjdR/starfield-update-1-12-30-june-9-2024,\n2024-06-14,1.12.32,Hotfix,Bug fixes,https://steamdb.info/patchnotes/14703494/,https://x.com/bethesdastudios/status/1801649010786087282,\n2024-07-02,1.12.36,Hotfix,Bug fixes,https://steamdb.info/patchnotes/14849439/,https://x.com/BethesdaStudios/status/1808162888659489231,\n2024-08-20,1.13.61.0,Major update,\"Major update with rover, XSS display\",https://steamdb.info/patchnotes/15221543/,https://bethesda.net/en/article/Emj9ipPXy3RsdbKPaSnjK/starfields-rev-8-land-vehicle-august-update,\n2024-09-17,1.14.68,Beta,Bug fixes,,https://bethesda.net/en/article/QSbsZDsZVAKO6Ft5LEzAh/starfield-september-update-patch-notes,\n2024-09-30,1.14.70,Major update,Accompanied Shattered Space,https://steamdb.info/patchnotes/15750300/,https://bethesda.net/en/article/75UgqsHOaUpuj8aK8LJOGQ/starfield-shattered-space-expansion-available-now-launch-trailer,\n2024-11-05,1.14.74,Beta,Bug fixes,https://store.steampowered.com/news/app/1716740/view/4461471496628339038,https://bethesda.net/en/game/starfield/article/38q2uff5qyS82wZoiPtvOA/starfield-update-1-14-74-november-5-2024-beta,\n2024-11-19,1.14.74,Patch,\"Free rover Creation, CK gets lip sync\",https://steamdb.info/patchnotes/16177013/,https://bethesda.net/en/article/38q2uff5qyS82wZoiPtvOA/starfield-update-1-14-74-november-19-2024,https://bethesda.net/en/article/mqjRpu4DgOPKOdHE20SC1/starfields-november-update-is-now-live\n2025-01-28,1.14.78,Creation Kit only,Creation Kit update only,https://steamdb.info/patchnotes/17083653/,,\n2025-05-06,1.15.214,Beta,Bug and QOL fixes,https://steamdb.info/patchnotes/18285521/,https://bethesda.net/en/article/3eFYYUUqzOpOSv086XWMh9/starfield-update-notes-may,\n2025-05-14,1.15.215,Beta,No release notes; probably reimplemented bug and QOL fixes,,https://bethesda.net/en/article/3eFYYUUqzOpOSv086XWMh9/starfield-update-notes-may,\n2025-05-22,1.15.216,Patch,Bug and QOL fixes,https://steamdb.info/patchnotes/18483158/,,\n2025-07-22,1.15.222,Beta,No release notes; bug and QOL fixes per X post,,https://store.steampowered.com/news/app/1716740/view/529852742889375536,\n2025-08-05,1.15.222,Patch,Bug and QOL fixes,https://steamdb.info/patchnotes/19278288/,https://bethesda.net/en/article/1FLEONINYlSMZPPhd7U5IT/starfield-update-1-15-222-august-5-2025,https://xcancel.com/bethesdastudios/status/1952756891060187396\n2026-04-07,1.16.236,Major update,Major update with Free Lanes and Terran Armada,https://steamdb.info/patchnotes/22444263/,https://bethesda.net/en/article/5nPiSbxPOEGNSxz00DK4ms/starfield-free-lanes-update-notes,\n2026-05-14,1.16.242,Patch,Bug updates,https://steamdb.info/patchnotes/23038534/,https://bethesda.net/en/article/2HBTwuF9g9baAQkEud4WZ9/starfield-update-1-16-242-may-14-2026,\n2026-06-11,1.16.244,Patch,Bug updates,https://steamdb.info/patchnotes/23518663/,https://bethesda.net/en/game/starfield/article/4AEN5YItpUxHJ1rdx5RT5l/starfield-update-1-16-244-june-2026,\n"</script></div>
+
+
+<footer>
+  <p><a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> of Richard Presents Starfield Essentials made this page: <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">youtube.com/@RichardBejtlich</a>.</p>
+  <p>This is an unofficial page, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.</p>
+  <p>The source is at <a href="https://github.com/taosecurity/starfield-version-history" target="_blank" rel="noopener">github.com/taosecurity/starfield-version-history</a>.</p>
+</footer>
+</main>
+</div>
+<script src="assets/kit.e61e3e0932.js"></script>
+<script src="assets/vh.9bafed622d.js"></script>
+<script src="assets/spy.bb87367892.js"></script>
+<script src="assets/menu-toggle.2c3394fd64.js"></script>
+</body>
+</html>
