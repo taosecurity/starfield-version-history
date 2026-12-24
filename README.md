@@ -49,12 +49,14 @@ If a line has a mistake, the page still shows all the other lines and names the 
 - Dates are when each version reached Steam (for betas, when the opt-in beta opened). Xbox and Game Pass sometimes got an update on a different day.
 - [SteamDB](https://steamdb.info/app/1716740/patchnotes/) keeps the full list of Steam builds, including ones Bethesda didn't announce.
 
-Found a mistake, such as a wrong date or a missing version? Open an issue: https://github.com/taosecurity/starfield-version-history/issues
+## Found a mistake?
 
-## Credits and License
+If you find a mistake, such as a wrong date or a missing version, open an issue: https://github.com/taosecurity/starfield-version-history/issues
+
+## Credits and license
 
 Richard Bejtlich of [Richard Presents Starfield Essentials](https://www.youtube.com/@RichardBejtlich) made this page. I am the developer, and Claude is the programmer. More Starfield tools and references are on the [Richard Presents Development Hub](https://taosecurity.github.io/).
 
 This is an unofficial list, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.
 
-The page is `index.html`, with its styles and scripts in `assets/`. It reads `versions.csv` and has no external dependencies. Its code is MIT licensed; see [LICENSE](LICENSE). The version list is a set of facts with links to their sources.
+The page is `index.html`, with its styles and scripts in `assets/`. It reads `versions.csv` and has no external dependencies. Its code is MIT licensed; see [LICENSE](LICENSE). The version list is a set of facts with links to their sources. Starfield and its names, text and data belong to their owners.
