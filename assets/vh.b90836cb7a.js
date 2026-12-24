@@ -1,4 +1,4 @@
-/* Starfield Version History page script: reads versions.csv (or the CSV block in preview.html) and builds the page. */
+/* Starfield Version History page script: reads versions.csv and builds the page. */
 (function () {
   var KINDS = [["Launch", 45, 85], ["Major update", 140, 50], ["Patch", 205, 65], ["Hotfix", 340, 60], ["Beta", 275, 50], ["Creation Kit only", 25, 75], ["Pre-release", 220, 12]];
   var FIELDS = ['Date', 'Version', 'Kind', 'Highlights', 'SteamDB', 'Bethesda', 'Also'];
@@ -93,7 +93,7 @@
       var box = $('errors'); box.hidden = false;
       var ul = box.querySelector('ul'); data.errs.forEach(function (e) { ul.appendChild(el('li', null, e)); });
     }
-    if (!rows.length) { $('nomatch').hidden = false; $('eyebrow-n').textContent = '0 versions shown'; return; }
+    if (!rows.length) { $('nomatch').hidden = false; noDates('0 versions shown'); return; }
     // days since the previous version (any kind)
     rows.forEach(function (r, i) { r.gap = i ? Math.round((r.t - rows[i - 1].t) / DAY) : null; });
     // game versions everyone got: not betas, pre-release builds or Creation Kit only updates
@@ -250,7 +250,9 @@
     apply();
   }
 
-  function fail(msg) { var box = $('errors'); box.hidden = false; box.querySelector('ul').appendChild(el('li', null, msg)); $('eyebrow-n').textContent = 'versions.csv could not be read'; }
+  // the top line with nothing to date: the message instead of the count, and no date range after it
+  function noDates(text) { var n = $('eyebrow-n'); n.textContent = text; n.nextSibling.textContent = n.nextSibling.textContent.replace(/ \u00b7 \d{4}-\d\d-\d\d to \d{4}-\d\d-\d\d/, ''); }
+  function fail(msg) { var box = $('errors'); box.hidden = false; box.querySelector('ul').appendChild(el('li', null, msg)); noDates('versions.csv could not be read'); }
   var inline = document.getElementById('csv');
   if (inline) render(load(JSON.parse(inline.textContent)));
   else fetch('versions.csv', { cache: 'no-cache' }).then(function (r) {
