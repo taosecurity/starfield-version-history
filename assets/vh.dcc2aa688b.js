@@ -110,11 +110,16 @@
     ];
     var sb = $('stats');
     stats.forEach(function (s) { var d = el('div', { 'class': 'stat h' + s[2] }); d.appendChild(el('b', null, s[0])); d.appendChild(el('span', null, s[1])); sb.appendChild(d); });
-    $('eyebrow-n').textContent = rows.length + ' versions · ' + rows[0].Date + ' to ' + last.Date;
+    // the top line: the count, then the date range in the text just after it
+    var count = $('eyebrow-n'); count.textContent = rows.length + ' versions';
+    count.nextSibling.textContent = count.nextSibling.textContent.replace(/\d{4}-\d\d-\d\d to \d{4}-\d\d-\d\d/, rows[0].Date + ' to ' + last.Date);
 
     timeline(rows);
     table(rows);
     filters(rows);
+    // a link such as #y2024: its section was hidden when the browser looked, so go there now
+    var target = location.hash && document.getElementById(location.hash.slice(1));
+    if (target && !window.scrollY) target.scrollIntoView();
   }
 
   function timeline(rows) {
@@ -144,7 +149,9 @@
       var c = add('circle', { cx: x(r.t).toFixed(1), cy: TOP + i * LANE + LANE / 2, r: 6.5, tabindex: 0,
         'class': kindClass(r.Kind) });
       var ti = document.createElementNS(NS, 'title'); ti.textContent = r.Date + '  ' + r.Version + '  ' + r.Kind + '\n' + r.Highlights; c.appendChild(ti);
-      c.addEventListener('click', function () { var row = document.getElementById('v-' + r.idx); if (row && !row.hidden) { row.scrollIntoView({ block: 'center' }); flash(row); } });
+      function go() { var row = document.getElementById('v-' + r.idx); if (row && !row.hidden) { row.scrollIntoView({ block: 'center' }); flash(row); } }
+      c.addEventListener('click', go);
+      c.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
     });
     $('timeline').appendChild(svg);
     var lg = $('legend');

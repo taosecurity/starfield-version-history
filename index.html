@@ -26,11 +26,11 @@
     <li class="gap"><a class="sec edge h175" href="#milestones">Other milestones</a></li>
     <li><a class="sec edge h45" href="#kinds">Kinds of version</a></li>
     <li><a class="sec edge h275" href="#edit">Adding a version</a></li>
-    <li><a class="sec edge h340" href="#about">About this list</a></li>
+    <li><a class="sec edge h340" href="#about">About this page</a></li>
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow"><span id="eyebrow-n">loading versions.csv</span> &middot; page built 2026-12-21</p>
+  <p class="eyebrow"><span id="eyebrow-n">36 versions</span> &middot; 2023-08-17 to 2026-06-11 &middot; page built 2026-12-24</p>
   <div class="titlebar"><h1>Starfield Version History</h1></div>
   <p class="lede">This page lists every Starfield version from the 2023 review build to today. For each one it shows when it came out, what kind of update it was, and its highlights and links to the patch notes on SteamDB and Bethesda.net.</p>
   <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
@@ -46,7 +46,7 @@
     <li>Need help with Richard's mods? Visit <a href="https://taosecurity.github.io/starfield-help-richard-help-you/" target="_blank" rel="noopener">Help Richard Help You</a>. Read Richard's <a href="https://taosecurity.github.io/starfield-pmt-guide/" target="_blank" rel="noopener">Public Modding Tools guide</a>.</li>
   </ul>
 </section>
-<section id="whats-new" class="cat news h25"><h2>What&#x27;s new</h2><ul><li><strong>2026-12-21.</strong> The menu now starts with a link to the <a href="https://taosecurity.github.io/" target="_blank" rel="noopener">Richard Presents Development Hub</a>, which lists Richard&#x27;s other Starfield sites and tools.</li><li><strong>2026-12-03.</strong> The page now has a Richard is modding panel that links to Richard&#x27;s mods at Creations and Nexus Mods, and to Help Richard Help You.</li><li><strong>2026-11-29.</strong> The page now has the same look as the other Richard Presents pages: the same menu, What&#x27;s new panel, section panels and footer.</li></ul><details class="news-older"><summary>Earlier changes (3)</summary><ul><li><strong>2026-11-19.</strong> Bethesda opened its <a href="https://starfield.creationkit.bethesda.net/Main_Page" target="_blank" rel="noopener">official Creation Kit documentation</a> for Starfield to the public. It isn&#x27;t a game version, so it is listed under <a href="#milestones">Other milestones</a>.</li><li><strong>2026-06-11.</strong> Version 1.16.244 is the current Starfield version. It is a patch with bug fixes, and no newer version had come out by 2026-11-20.</li><li><strong>2026-04-07.</strong> Version 1.16.236 was a major update that brought Free Lanes and the Terran Armada.</li></ul></details></section>
+<section id="whats-new" class="cat news h25"><h2>What&#x27;s new</h2><ul><li><strong>2026-12-24.</strong> The page now matches the other Richard Presents pages: the line at the top always has the same order, the last panel is About this page, and the footer links to the place to report a mistake. A link to a year now opens at that year, and the Enter key works on the timeline dots. Back no longer leaves old search words over the full list.</li><li><strong>2026-12-21.</strong> The menu now starts with a link to the <a href="https://taosecurity.github.io/" target="_blank" rel="noopener">Richard Presents Development Hub</a>, which lists Richard&#x27;s other Starfield sites and tools.</li><li><strong>2026-12-03.</strong> The page now has a Richard is modding panel that links to Richard&#x27;s mods at Creations and Nexus Mods, and to Help Richard Help You.</li></ul><details class="news-older"><summary>Earlier changes (4)</summary><ul><li><strong>2026-11-29.</strong> The page now has the same look as the other Richard Presents pages: the same menu, What&#x27;s new panel, section panels and footer.</li><li><strong>2026-11-19.</strong> Bethesda opened its <a href="https://starfield.creationkit.bethesda.net/Main_Page" target="_blank" rel="noopener">official Creation Kit documentation</a> for Starfield to the public. It isn&#x27;t a game version, so it is listed under <a href="#milestones">Other milestones</a>.</li><li><strong>2026-06-11.</strong> Version 1.16.244 is the current Starfield version. It is a patch with bug fixes, and no newer version had come out by 2026-11-20.</li><li><strong>2026-04-07.</strong> Version 1.16.236 was a major update that brought Free Lanes and the Terran Armada.</li></ul></details></section>
 
 <div class="lead"><section id="timeline-sec">
   <h2>Timeline</h2>
@@ -55,7 +55,7 @@
   <p class="byline">Hover over a dot for its version, or click it to jump to its row.</p>
 </section>
 <div class="bar">
-  <div class="qwrap"><input type="search" id="q" placeholder="Search versions and highlights (press /)" aria-label="Search">
+  <div class="qwrap"><input type="search" id="q" placeholder="Search versions and highlights (press /)" aria-label="Search" autocomplete="off">
   <button type="button" id="qclear">Clear</button></div>
   <div class="chips" id="chips" aria-label="Show kinds"></div>
   <span class="count" id="count"></span>
@@ -99,29 +99,24 @@
     <li>If a line has a mistake, the page still shows all the other lines and names the bad one in a red box at the top.</li>
   </ul>
   <p>Anyone else who spots a wrong date or a missing version can <a href="https://github.com/taosecurity/starfield-version-history/issues">open an issue</a>.</p>
-</section>
-<section id="about" class="cat h340">
-  <h2>About this list</h2>
-  <ul>
+</section><section class="cat about h340" id="about"><h2>About this page</h2>  <ul>
     <li>Richard Bejtlich has been manually compiling this list since September 2023, and asked Claude to convert it from a private Google Sheet into a public page hosted by GitHub.</li>
     <li>This is an unofficial list, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.</li>
     <li>Dates are when each version reached Steam (betas: when the opt-in beta opened). Xbox and Game Pass sometimes got an update on a different day.</li>
     <li>SteamDB keeps the full list of Steam builds, including ones Bethesda didn't announce: <a href="https://steamdb.info/app/1716740/patchnotes/" target="_blank" rel="noopener">steamdb.info/app/1716740/patchnotes</a>.</li>
     <li>Some updates share one Bethesda article, for example a beta and its full release, so two rows can link the same notes.</li>
-    <li>The page code is MIT licensed.</li>
-  </ul>
-</section></div>
+  </ul><p>The page code is under the MIT license. Starfield and its names, text and data belong to their owners.</p></section></div>
 
 
 <footer>
   <p><a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a> of Richard Presents Starfield Essentials made this page: <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">youtube.com/@RichardBejtlich</a>.</p>
   <p>This is an unofficial page, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.</p>
-  <p>The source is at <a href="https://github.com/taosecurity/starfield-version-history" target="_blank" rel="noopener">github.com/taosecurity/starfield-version-history</a>.</p>
+  <p>The source is at <a href="https://github.com/taosecurity/starfield-version-history" target="_blank" rel="noopener">github.com/taosecurity/starfield-version-history</a>. Found a mistake? <a href="https://github.com/taosecurity/starfield-version-history/issues" target="_blank" rel="noopener">Open an issue on GitHub</a>.</p>
 </footer>
 </main>
 </div>
 <script src="assets/kit.fe2c1f35d0.js"></script>
-<script src="assets/vh.9bafed622d.js"></script>
+<script src="assets/vh.dcc2aa688b.js"></script>
 <script src="assets/spy.4c040438c5.js"></script>
 <script src="assets/menu-toggle.649989d7c1.js"></script>
 </body>

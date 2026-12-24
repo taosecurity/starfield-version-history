@@ -6,9 +6,15 @@
   "menu-toggle.js": "assets/menu-toggle.649989d7c1.js",
   "spy.js": "assets/spy.4c040438c5.js",
   "vh.css": "assets/vh.df21e0a85e.css",
-  "vh.js": "assets/vh.9bafed622d.js"
+  "vh.js": "assets/vh.dcc2aa688b.js"
  },
  "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'",
+ "facts": {
+  "counts": [
+   "36 versions"
+  ],
+  "game": ""
+ },
  "files": [
   ".nojekyll",
   "assets/house.1b1444414a.css",
@@ -16,16 +22,16 @@
   "assets/kit.fe2c1f35d0.js",
   "assets/menu-toggle.649989d7c1.js",
   "assets/spy.4c040438c5.js",
-  "assets/vh.9bafed622d.js",
+  "assets/vh.dcc2aa688b.js",
   "assets/vh.df21e0a85e.css",
   "index.html"
  ],
- "fingerprint": "sha256:9a68e13afb11052373114883139c2055aea16f86e7e3a3477e7943f2e75f1cec",
+ "fingerprint": "sha256:704f49747401f02e7efab85a8a611327e303c360b2ec108d5dc4e99cbbe21016",
  "kit": "1",
  "pages": {
   "index.html": {
-   "date": "2026-12-21",
-   "hash": "57dfbecece313c59df0a43378da969347df33a06c83980aecd8acdf02752c14e"
+   "date": "2026-12-24",
+   "hash": "1bbef801180d594c29c6dfd427c4cdefc0996d5f1881bd368c62547b17a9d354"
   }
  },
  "schema": 1
