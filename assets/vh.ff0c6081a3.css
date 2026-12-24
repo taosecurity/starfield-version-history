@@ -6,6 +6,7 @@
 .toc a.none { opacity: .45; }
 main { display: grid; gap: 28px; min-width: 0; padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 header, section { display: grid; gap: 12px; min-width: 0; }
+#stats { scroll-margin-top: 16px; }
 .byline { font-size: 14px; color: var(--muted); }
 section.cat ol { margin: 0; padding-left: 1.25em; display: grid; gap: 6px; }
 section.year > h2 { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
