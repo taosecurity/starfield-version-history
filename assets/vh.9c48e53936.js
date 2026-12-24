@@ -228,7 +228,7 @@
     var q = $('q'), chips = $('chips'), on = {};
     KINDS.forEach(function (k) {
       on[k[0]] = true;
-      var lab = el('label', { 'class': 'chip ' + kindClass(k[0]) }), cb = el('input', { type: 'checkbox' });
+      var lab = el('label', { 'class': 'chip ' + kindClass(k[0]) }), cb = el('input', { type: 'checkbox', autocomplete: 'off' });
       cb.checked = true; cb.addEventListener('change', function () { on[k[0]] = cb.checked; apply(); });
       lab.appendChild(cb); lab.appendChild(el('i', { 'class': 'dot' })); lab.appendChild(document.createTextNode(k[0]));
       chips.appendChild(lab);
