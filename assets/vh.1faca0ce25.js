@@ -117,9 +117,11 @@
     timeline(rows);
     table(rows);
     filters(rows);
-    // a link such as #y2024: its section was hidden when the browser looked, so go there now
+    // a link such as #y2024 or #about: the tables above it were not there when the browser looked, so go there now
+    // (after Back or a reload the browser puts the reader's own place back instead)
     var target = location.hash && document.getElementById(location.hash.slice(1));
-    if (target && !window.scrollY) target.scrollIntoView();
+    var nav = performance.getEntriesByType('navigation')[0];
+    if (target && (!window.scrollY || (nav && nav.type === 'navigate'))) target.scrollIntoView();
   }
 
   function timeline(rows) {
